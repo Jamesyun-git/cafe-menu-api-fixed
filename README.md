@@ -7,12 +7,12 @@
 Docker Desktop을 켠 뒤, 터미널에서 세 줄을 차례로 입력합니다.
 
 ```
-git clone [이 저장소 주소]
-docker build -t cafe-menu-api cafe-menu-api
+git clone https://github.com/Jamesyun-git/cafe-menu-api-fixed.git
+docker build -t cafe-menu-api cafe-menu-api-fixed
 docker run --rm -p 8000:8000 cafe-menu-api
 ```
 
-둘째 줄의 마지막 `cafe-menu-api`는 clone으로 생긴 폴더 이름입니다. 받은 폴더를 VS Code로 열고 그 안의 터미널에서 실행한다면 `docker build -t cafe-menu-api .`처럼 점( . )으로 써도 됩니다.
+둘째 줄의 마지막 `cafe-menu-api-fixed`는 clone으로 생긴 폴더 이름입니다. 받은 폴더를 VS Code로 열고 그 안의 터미널에서 실행한다면 `docker build -t cafe-menu-api .`처럼 점( . )으로 써도 됩니다.
 
 브라우저에서 http://127.0.0.1:8000/docs 를 열고 GET /menu → Try it out → Execute를 누릅니다.
 끌 때는 터미널에서 Ctrl+C를 누릅니다.
